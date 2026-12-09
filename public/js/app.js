@@ -51,3 +51,7 @@ document
 
 setupGenres();
 loadGames();
+// Register the service worker so the app can work offline
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("/sw.js");
+}
