@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Game Catalogue</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="manifest" href="manifest.json" />
+  </head>
+  <body>
+    <header><h1>Game Catalogue</h1></header>
+    <main>
+      <form id="filters" role="search">
+        <label for="search">Search by title</label>
+        <input id="search" type="search" placeholder="e.g. Mario" />
+
+        <label for="genre">Filter by genre</label>
+        <select id="genre">
+          <option value="">All genres</option>
+        </select>
+      </form>
+
+      <p id="status" aria-live="polite"></p>
+      <ul id="list"></ul>
+    </main>
+    <script src="js/app.js"></script>
+  </body>
+</html>

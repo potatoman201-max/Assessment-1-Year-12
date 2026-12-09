@@ -25,3 +25,25 @@ li {
   padding: 0.6rem;
   border-bottom: 1px solid #ddd;
 }
+form {
+  display: grid;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+label {
+  font-weight: bold;
+}
+input,
+select {
+  width: 100%;
+  box-sizing: border-box;
+}
+li {
+  background: #f6f6f6;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+}
+:focus-visible {
+  outline: 3px solid #0057d9;
+  outline-offset: 2px;
+}
